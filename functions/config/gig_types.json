@@ -1,0 +1,79 @@
+{
+
+  "types": [
+
+    {
+
+      "id": "events",
+
+      "label": "Events",
+
+      "icon": "confetti",
+
+      "color": "#0A66C2",
+
+      "keywords": ["event", "corporate", "launch", "party", "festival"]
+
+    },
+
+    {
+
+      "id": "weddings",
+
+      "label": "Weddings",
+
+      "icon": "heart",
+
+      "color": "#E23744",
+
+      "keywords": ["wedding", "bride", "groom", "sangeet", "mehendi", "reception"]
+
+    },
+
+    {
+
+      "id": "promo",
+
+      "label": "Promo",
+
+      "icon": "speakerphone",
+
+      "color": "#10B981",
+
+      "keywords": ["promo", "promotion", "brand", "canvass", "marketing", "sampling"]
+
+    },
+
+    {
+
+      "id": "expos",
+
+      "label": "Expos",
+
+      "icon": "building",
+
+      "color": "#6366F1",
+
+      "keywords": ["expo", "exhibition", "trade", "stall", "booth"]
+
+    },
+
+    {
+
+      "id": "shows",
+
+      "label": "Shows",
+
+      "icon": "music",
+
+      "color": "#F59E0B",
+
+      "keywords": ["concert", "show", "performance", "stage", "theatre", "music"]
+
+    }
+
+  ]
+
+}
+
+

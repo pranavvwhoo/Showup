@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Google Maps API key — value injected from android/local.properties via build.gradle.kts -->
+    <string name="google_maps_api_key" translatable="false">AIzaSyDgTVZbiRzr92tYp2_g2jmxXl_oSu5UUKI</string>
+</resources>
